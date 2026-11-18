@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "VFX Rack",
+      "hasCanvas": true,
+      "bodyTextLen": 2536,
+      "bodyTextHash": "d348a09f28c191a5a246d2897e9f1f129a3ecf92405a707a8057ffbde45e79e0",
+      "bodyTextPrefix": "VFX Rack 112 pulled effects · one WebGL stage Layer 3D 2D – fps ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "VFX Rack",
+      "hasCanvas": true,
+      "bodyTextLen": 2536,
+      "bodyTextHash": "d348a09f28c191a5a246d2897e9f1f129a3ecf92405a707a8057ffbde45e79e0",
+      "bodyTextPrefix": "VFX Rack 112 pulled effects · one WebGL stage Layer 3D 2D – fps ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

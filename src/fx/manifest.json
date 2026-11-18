@@ -1,0 +1,1097 @@
+{
+  "name": "VFX Rack",
+  "webgl": "One WebGL2 context (three.js r185). Effekseer 1.70e WASM draws into that context after the three pass. three.quarks, three-particles, LightningStrike, three-nebula, and NVIDIA GameWorks ports (compute-particle embers, fire, smoke, and a heightfield water surface) draw in the same scene. tsParticles presets use Canvas2D stacked on the stage.",
+  "effects": [
+    {
+      "id": "efk-fx-effekseer-runtime-Resources-Laser01-efk",
+      "engine": "effekseer",
+      "name": "Laser01",
+      "group": "Runtime 1.70",
+      "file": "/fx/effekseer/runtime/Resources/Laser01.efk",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-runtime-Resources-Laser02-efk",
+      "engine": "effekseer",
+      "name": "Laser02",
+      "group": "Runtime 1.70",
+      "file": "/fx/effekseer/runtime/Resources/Laser02.efk",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-runtime-Resources-Simple_Ribbon_Parent-efk",
+      "engine": "effekseer",
+      "name": "Simple Ribbon Parent",
+      "group": "Runtime 1.70",
+      "file": "/fx/effekseer/runtime/Resources/Simple_Ribbon_Parent.efk",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-runtime-Resources-Simple_Ribbon_Sword-efk",
+      "engine": "effekseer",
+      "name": "Simple Ribbon Sword",
+      "group": "Runtime 1.70",
+      "file": "/fx/effekseer/runtime/Resources/Simple_Ribbon_Sword.efk",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-runtime-Resources-Simple_Ring_Shape1-efk",
+      "engine": "effekseer",
+      "name": "Simple Ring Shape1",
+      "group": "Runtime 1.70",
+      "file": "/fx/effekseer/runtime/Resources/Simple_Ring_Shape1.efk",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-runtime-Resources-Simple_Ring_Shape2-efk",
+      "engine": "effekseer",
+      "name": "Simple Ring Shape2",
+      "group": "Runtime 1.70",
+      "file": "/fx/effekseer/runtime/Resources/Simple_Ring_Shape2.efk",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-runtime-Resources-Simple_Sprite_FixedYAxis-efk",
+      "engine": "effekseer",
+      "name": "Simple Sprite FixedYAxis",
+      "group": "Runtime 1.70",
+      "file": "/fx/effekseer/runtime/Resources/Simple_Sprite_FixedYAxis.efk",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-runtime-Resources-Simple_Track1-efk",
+      "engine": "effekseer",
+      "name": "Simple Track1",
+      "group": "Runtime 1.70",
+      "file": "/fx/effekseer/runtime/Resources/Simple_Track1.efk",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-runtime-Resources-block-efk",
+      "engine": "effekseer",
+      "name": "block",
+      "group": "Runtime 1.70",
+      "file": "/fx/effekseer/runtime/Resources/block.efk",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Laser01-efkefc",
+      "engine": "effekseer",
+      "name": "Laser01",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Laser01.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Laser02-efkefc",
+      "engine": "effekseer",
+      "name": "Laser02",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Laser02.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Laser03-efkefc",
+      "engine": "effekseer",
+      "name": "Laser03",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Laser03.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Simple_Distortion-efkefc",
+      "engine": "effekseer",
+      "name": "Simple Distortion",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Simple_Distortion.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Simple_Model_UV-efkefc",
+      "engine": "effekseer",
+      "name": "Simple Model UV",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Simple_Model_UV.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Simple_Ribbon_Parent-efkefc",
+      "engine": "effekseer",
+      "name": "Simple Ribbon Parent",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Simple_Ribbon_Parent.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Simple_Ribbon_Sword-efkefc",
+      "engine": "effekseer",
+      "name": "Simple Ribbon Sword",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Simple_Ribbon_Sword.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Simple_Ring_Shape1-efkefc",
+      "engine": "effekseer",
+      "name": "Simple Ring Shape1",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Simple_Ring_Shape1.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Simple_Ring_Shape2-efkefc",
+      "engine": "effekseer",
+      "name": "Simple Ring Shape2",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Simple_Ring_Shape2.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Simple_SpawnMethod1-efkefc",
+      "engine": "effekseer",
+      "name": "Simple SpawnMethod1",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Simple_SpawnMethod1.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Simple_Sprite_BillBoard-efkefc",
+      "engine": "effekseer",
+      "name": "Simple Sprite BillBoard",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Simple_Sprite_BillBoard.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Simple_Sprite_Directional-efkefc",
+      "engine": "effekseer",
+      "name": "Simple Sprite Directional",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Simple_Sprite_Directional.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Simple_Sprite_Fixed-efkefc",
+      "engine": "effekseer",
+      "name": "Simple Sprite Fixed",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Simple_Sprite_Fixed.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Simple_Sprite_FixedYAxis-efkefc",
+      "engine": "effekseer",
+      "name": "Simple Sprite FixedYAxis",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Simple_Sprite_FixedYAxis.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Simple_Track1-efkefc",
+      "engine": "effekseer",
+      "name": "Simple Track1",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Simple_Track1.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Simple_Turbulence_Fireworks-efkefc",
+      "engine": "effekseer",
+      "name": "Simple Turbulence Fireworks",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Simple_Turbulence_Fireworks.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Basic-Simple_Turbulence_Particles-efkefc",
+      "engine": "effekseer",
+      "name": "Simple Turbulence Particles",
+      "group": "00_Basic",
+      "file": "/fx/effekseer/samples/00_Basic/Simple_Turbulence_Particles.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Version16-Aura01-efkefc",
+      "engine": "effekseer",
+      "name": "Aura01",
+      "group": "00_Version16",
+      "file": "/fx/effekseer/samples/00_Version16/Aura01.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Version16-Aura01_HDR-efkefc",
+      "engine": "effekseer",
+      "name": "Aura01 HDR",
+      "group": "00_Version16",
+      "file": "/fx/effekseer/samples/00_Version16/Aura01_HDR.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Version16-Barrior01-efkefc",
+      "engine": "effekseer",
+      "name": "Barrior01",
+      "group": "00_Version16",
+      "file": "/fx/effekseer/samples/00_Version16/Barrior01.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Version16-Barrior01_HDR-efkefc",
+      "engine": "effekseer",
+      "name": "Barrior01 HDR",
+      "group": "00_Version16",
+      "file": "/fx/effekseer/samples/00_Version16/Barrior01_HDR.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Version16-Barrior02-efkefc",
+      "engine": "effekseer",
+      "name": "Barrior02",
+      "group": "00_Version16",
+      "file": "/fx/effekseer/samples/00_Version16/Barrior02.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Version16-Barrior02_HDR-efkefc",
+      "engine": "effekseer",
+      "name": "Barrior02 HDR",
+      "group": "00_Version16",
+      "file": "/fx/effekseer/samples/00_Version16/Barrior02_HDR.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Version16-Barrior03-efkefc",
+      "engine": "effekseer",
+      "name": "Barrior03",
+      "group": "00_Version16",
+      "file": "/fx/effekseer/samples/00_Version16/Barrior03.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Version16-ForceFieldTornado-efkefc",
+      "engine": "effekseer",
+      "name": "ForceFieldTornado",
+      "group": "00_Version16",
+      "file": "/fx/effekseer/samples/00_Version16/ForceFieldTornado.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_Version16-ProceduralPudding-efkefc",
+      "engine": "effekseer",
+      "name": "ProceduralPudding",
+      "group": "00_Version16",
+      "file": "/fx/effekseer/samples/00_Version16/ProceduralPudding.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-02_Tktk03-Light-efkefc",
+      "engine": "effekseer",
+      "name": "Light",
+      "group": "02_Tktk03",
+      "file": "/fx/effekseer/samples/02_Tktk03/Light.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-02_Tktk03-ToonHit-efkefc",
+      "engine": "effekseer",
+      "name": "ToonHit",
+      "group": "02_Tktk03",
+      "file": "/fx/effekseer/samples/02_Tktk03/ToonHit.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-02_Tktk03-ToonWater-efkefc",
+      "engine": "effekseer",
+      "name": "ToonWater",
+      "group": "02_Tktk03",
+      "file": "/fx/effekseer/samples/02_Tktk03/ToonWater.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-03_Hanmado01-Effect-hit_hanmado_0409-efkefc",
+      "engine": "effekseer",
+      "name": "hit hanmado 0409",
+      "group": "03_Hanmado01",
+      "file": "/fx/effekseer/samples/03_Hanmado01/Effect/hit_hanmado_0409.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_MaterialBasic-AlphaCutoff-efkefc",
+      "engine": "effekseer",
+      "name": "AlphaCutoff",
+      "group": "00_MaterialBasic",
+      "file": "/fx/effekseer/samples/00_MaterialBasic/AlphaCutoff.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_MaterialBasic-Dissolve-efkefc",
+      "engine": "effekseer",
+      "name": "Dissolve",
+      "group": "00_MaterialBasic",
+      "file": "/fx/effekseer/samples/00_MaterialBasic/Dissolve.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_MaterialBasic-Falloff-efkefc",
+      "engine": "effekseer",
+      "name": "Falloff",
+      "group": "00_MaterialBasic",
+      "file": "/fx/effekseer/samples/00_MaterialBasic/Falloff.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_MaterialBasic-ImageDistortion-efkefc",
+      "engine": "effekseer",
+      "name": "ImageDistortion",
+      "group": "00_MaterialBasic",
+      "file": "/fx/effekseer/samples/00_MaterialBasic/ImageDistortion.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_MaterialBasic-PolarCoords-efkefc",
+      "engine": "effekseer",
+      "name": "PolarCoords",
+      "group": "00_MaterialBasic",
+      "file": "/fx/effekseer/samples/00_MaterialBasic/PolarCoords.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_MaterialBasic-RampMap-efkefc",
+      "engine": "effekseer",
+      "name": "RampMap",
+      "group": "00_MaterialBasic",
+      "file": "/fx/effekseer/samples/00_MaterialBasic/RampMap.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_MaterialBasic-Unlit-efkefc",
+      "engine": "effekseer",
+      "name": "Unlit",
+      "group": "00_MaterialBasic",
+      "file": "/fx/effekseer/samples/00_MaterialBasic/Unlit.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "efk-fx-effekseer-samples-00_MaterialBasic-VertexTransform-efkefc",
+      "engine": "effekseer",
+      "name": "VertexTransform",
+      "group": "00_MaterialBasic",
+      "file": "/fx/effekseer/samples/00_MaterialBasic/VertexTransform.efkefc",
+      "loop": 3.2,
+      "kind": "oneshot"
+    },
+    {
+      "id": "neb-snow",
+      "engine": "nebula",
+      "name": "Snow field",
+      "group": "Sprite",
+      "source": "sandbox/examples/SpriteRendererSnow",
+      "textures": [
+        "/fx/nebula/assets/snow.png"
+      ],
+      "fit": 0.012,
+      "camera": [
+        0,
+        100,
+        1000
+      ]
+    },
+    {
+      "id": "neb-gravity",
+      "engine": "nebula",
+      "name": "Gravity fountain",
+      "group": "Sprite",
+      "source": "sandbox/examples/SpriteRendererGravity",
+      "textures": [
+        "/fx/nebula/assets/dot.png"
+      ],
+      "fit": 0.05,
+      "camera": [
+        0,
+        40,
+        500
+      ]
+    },
+    {
+      "id": "neb-point",
+      "engine": "nebula",
+      "name": "Point ribbon",
+      "group": "Sprite",
+      "source": "sandbox/examples/SpriteRendererPointZone",
+      "textures": [
+        "/fx/nebula/assets/dot.png"
+      ],
+      "fit": 0.04,
+      "camera": [
+        0,
+        80,
+        320
+      ]
+    },
+    {
+      "id": "neb-vortex",
+      "engine": "nebula",
+      "name": "Vortex",
+      "group": "Sprite",
+      "source": "sandbox/examples/Vortex",
+      "textures": [
+        "/fx/nebula/assets/dot.png"
+      ],
+      "fit": 0.05,
+      "camera": [
+        0,
+        0,
+        500
+      ]
+    },
+    {
+      "id": "neb-curl",
+      "engine": "nebula",
+      "name": "Curl noise column",
+      "group": "Sprite",
+      "source": "sandbox/examples/CurlNoise",
+      "textures": [
+        "/fx/nebula/assets/dot.png"
+      ],
+      "fit": 0.045,
+      "camera": [
+        0,
+        0,
+        620
+      ]
+    },
+    {
+      "id": "neb-eight",
+      "engine": "nebula",
+      "name": "Eight diagrams",
+      "group": "Sprite",
+      "source": "sandbox/examples/EightDiagrams",
+      "textures": [
+        "/fx/nebula/assets/dot.png"
+      ],
+      "fit": 0.09,
+      "camera": [
+        0,
+        40,
+        260
+      ]
+    },
+    {
+      "id": "neb-ring",
+      "engine": "nebula",
+      "name": "Ring zone",
+      "group": "Zones",
+      "source": "sandbox/examples/RingZone",
+      "textures": [
+        "/fx/nebula/assets/dot.png"
+      ],
+      "fit": 0.05,
+      "camera": [
+        0,
+        240,
+        360
+      ]
+    },
+    {
+      "id": "neb-disc",
+      "engine": "nebula",
+      "name": "Disc zone",
+      "group": "Zones",
+      "source": "sandbox/examples/DiscZone",
+      "textures": [
+        "/fx/nebula/assets/dot.png"
+      ],
+      "fit": 0.05,
+      "camera": [
+        0,
+        240,
+        360
+      ]
+    },
+    {
+      "id": "neb-cone",
+      "engine": "nebula",
+      "name": "Cone zone",
+      "group": "Zones",
+      "source": "sandbox/examples/ConeZone",
+      "textures": [
+        "/fx/nebula/assets/dot.png"
+      ],
+      "fit": 0.045,
+      "camera": [
+        0,
+        60,
+        460
+      ]
+    },
+    {
+      "id": "neb-cylinder",
+      "engine": "nebula",
+      "name": "Cylinder zone",
+      "group": "Zones",
+      "source": "sandbox/examples/CylinderZone",
+      "textures": [
+        "/fx/nebula/assets/dot.png"
+      ],
+      "fit": 0.045,
+      "camera": [
+        0,
+        60,
+        460
+      ]
+    },
+    {
+      "id": "neb-mesh",
+      "engine": "nebula",
+      "name": "Mesh shower",
+      "group": "Mesh",
+      "source": "sandbox/examples/MeshRenderer",
+      "textures": [],
+      "fit": 0.06,
+      "camera": [
+        0,
+        -100,
+        400
+      ]
+    },
+    {
+      "id": "neb-suzanne",
+      "engine": "nebula",
+      "name": "Suzanne burst",
+      "group": "Mesh",
+      "source": "sandbox/assets/suzanne",
+      "textures": [
+        "/fx/nebula/assets/suzanne/Suzanne.gltf"
+      ],
+      "fit": 0.06,
+      "camera": [
+        0,
+        20,
+        380
+      ]
+    },
+    {
+      "id": "neb-behaviors",
+      "engine": "nebula",
+      "name": "Emitter behaviours",
+      "group": "JSON",
+      "source": "sandbox/examples/EmitterBehaviors/data.js",
+      "file": "/fx/nebula/emitter-behaviors.json",
+      "textures": [
+        "/fx/nebula/assets/dot.png"
+      ],
+      "fit": 0.08,
+      "camera": [
+        0,
+        20,
+        180
+      ]
+    },
+    {
+      "id": "neb-lifecycle",
+      "engine": "nebula",
+      "name": "Lifecycle JSON",
+      "group": "JSON",
+      "source": "sandbox/examples/LifeCycleApi/data.json",
+      "file": "/fx/nebula/lifecycle.json",
+      "textures": [
+        "/fx/nebula/assets/dot.png"
+      ],
+      "fit": 0.12,
+      "camera": [
+        0,
+        10,
+        80
+      ]
+    },
+    {
+      "id": "tsp-fireworks",
+      "engine": "tsparticles",
+      "name": "Fireworks",
+      "group": "Bursts",
+      "preset": "fireworks",
+      "package": "@tsparticles/preset-fireworks"
+    },
+    {
+      "id": "tsp-fire",
+      "engine": "tsparticles",
+      "name": "Fire",
+      "group": "Bursts",
+      "preset": "fire",
+      "package": "@tsparticles/preset-fire"
+    },
+    {
+      "id": "tsp-confetti",
+      "engine": "tsparticles",
+      "name": "Confetti",
+      "group": "Bursts",
+      "preset": "confetti",
+      "package": "@tsparticles/preset-confetti"
+    },
+    {
+      "id": "tsp-snow",
+      "engine": "tsparticles",
+      "name": "Snow",
+      "group": "Ambient",
+      "preset": "snow",
+      "package": "@tsparticles/preset-snow"
+    },
+    {
+      "id": "tsp-fountain",
+      "engine": "tsparticles",
+      "name": "Fountain",
+      "group": "Bursts",
+      "preset": "fountain",
+      "package": "@tsparticles/preset-fountain"
+    },
+    {
+      "id": "tsp-links",
+      "engine": "tsparticles",
+      "name": "Links",
+      "group": "Ambient",
+      "preset": "links",
+      "package": "@tsparticles/preset-links"
+    },
+    {
+      "id": "tsp-stars",
+      "engine": "tsparticles",
+      "name": "Stars",
+      "group": "Ambient",
+      "preset": "stars",
+      "package": "@tsparticles/preset-stars"
+    },
+    {
+      "id": "tsp-hyperspace",
+      "engine": "tsparticles",
+      "name": "Hyperspace",
+      "group": "Motion",
+      "preset": "hyperspace",
+      "package": "@tsparticles/preset-hyperspace"
+    },
+    {
+      "id": "tsp-bubbles",
+      "engine": "tsparticles",
+      "name": "Bubbles",
+      "group": "Ambient",
+      "preset": "bubbles",
+      "package": "@tsparticles/preset-bubbles"
+    },
+    {
+      "id": "tsp-bigCircles",
+      "engine": "tsparticles",
+      "name": "Big circles",
+      "group": "Ambient",
+      "preset": "bigCircles",
+      "package": "@tsparticles/preset-big-circles"
+    },
+    {
+      "id": "tsp-triangles",
+      "engine": "tsparticles",
+      "name": "Triangles",
+      "group": "Ambient",
+      "preset": "triangles",
+      "package": "@tsparticles/preset-triangles"
+    },
+    {
+      "id": "tsp-firefly",
+      "engine": "tsparticles",
+      "name": "Firefly",
+      "group": "Ambient",
+      "preset": "firefly",
+      "package": "@tsparticles/preset-firefly"
+    },
+    {
+      "id": "tsp-seaAnemone",
+      "engine": "tsparticles",
+      "name": "Sea anemone",
+      "group": "Motion",
+      "preset": "seaAnemone",
+      "package": "@tsparticles/preset-sea-anemone"
+    },
+    {
+      "id": "qk-fire",
+      "engine": "quarks",
+      "name": "Fire column",
+      "group": "Fire",
+      "kind": "fire",
+      "source": "three.quarks cone sample + textures/circle.png",
+      "textures": [
+        "/fx/quarks/textures/circle.png",
+        "/fx/quarks/textures/cfxr smoke cloud x4.png"
+      ]
+    },
+    {
+      "id": "qk-muzzle",
+      "engine": "quarks",
+      "name": "Muzzle flash",
+      "group": "Fire",
+      "kind": "muzzle",
+      "loop": 0.9,
+      "source": "quarks.examples/muzzleFlashDemo.js",
+      "textures": [
+        "/fx/quarks/textures/texture1.png"
+      ]
+    },
+    {
+      "id": "qk-explosion",
+      "engine": "quarks",
+      "name": "Unity explosion",
+      "group": "Explosions",
+      "kind": "json",
+      "file": "/fx/quarks/ps.json",
+      "loop": 2.4,
+      "source": "quarks.examples/public/ps.json"
+    },
+    {
+      "id": "qk-acid",
+      "engine": "quarks",
+      "name": "Acid boil",
+      "group": "Fluid",
+      "kind": "json",
+      "file": "/fx/quarks/AcidBoiling.json",
+      "source": "quarks.examples/public/AcidBoiling.json"
+    },
+    {
+      "id": "qk-burst",
+      "engine": "quarks",
+      "name": "Sub emitter",
+      "group": "Bursts",
+      "kind": "json",
+      "file": "/fx/quarks/subEmitter2.json",
+      "loop": 2.2,
+      "source": "quarks.examples/public/subEmitter2.json"
+    },
+    {
+      "id": "nk-fire",
+      "engine": "nk",
+      "name": "Fire",
+      "group": "Fire",
+      "kind": "preset",
+      "file": "/fx/nk/effects/fire.json",
+      "source": "newkrok/three-particles examples-data.js"
+    },
+    {
+      "id": "nk-pixel-fire",
+      "engine": "nk",
+      "name": "Pixel fire",
+      "group": "Fire",
+      "kind": "preset",
+      "file": "/fx/nk/effects/pixel-fire.json",
+      "source": "newkrok/three-particles examples-data.js"
+    },
+    {
+      "id": "nk-flame-trail",
+      "engine": "nk",
+      "name": "Flame trail",
+      "group": "Fire",
+      "kind": "preset",
+      "file": "/fx/nk/effects/flame-trail.json",
+      "source": "newkrok/three-particles examples-data.js"
+    },
+    {
+      "id": "nk-fire-whip",
+      "engine": "nk",
+      "name": "Fire whip",
+      "group": "Fire",
+      "kind": "preset",
+      "file": "/fx/nk/effects/fire-whip-trail.json",
+      "source": "newkrok/three-particles examples-data.js"
+    },
+    {
+      "id": "nk-solar-flare",
+      "engine": "nk",
+      "name": "Solar flare",
+      "group": "Fire",
+      "kind": "preset",
+      "file": "/fx/nk/effects/solar-flare.json",
+      "source": "newkrok/three-particles examples-data.js"
+    },
+    {
+      "id": "nk-explosion",
+      "engine": "nk",
+      "name": "Explosion",
+      "group": "Explosions",
+      "kind": "preset",
+      "file": "/fx/nk/effects/explosion.json",
+      "source": "newkrok/three-particles examples-data.js"
+    },
+    {
+      "id": "nk-explosion-smoke",
+      "engine": "nk",
+      "name": "Explosion smoke",
+      "group": "Explosions",
+      "kind": "preset",
+      "file": "/fx/nk/effects/explosion-smoke.json",
+      "source": "newkrok/three-particles examples-data.js"
+    },
+    {
+      "id": "nk-explosion-with-smoke",
+      "engine": "nk",
+      "name": "Explosion with smoke",
+      "group": "Explosions",
+      "kind": "preset",
+      "file": "/fx/nk/effects/explosion-with-smoke.json",
+      "source": "newkrok/three-particles examples-data.js"
+    },
+    {
+      "id": "nk-fireworks",
+      "engine": "nk",
+      "name": "Fireworks",
+      "group": "Bursts",
+      "kind": "preset",
+      "file": "/fx/nk/effects/fireworks.json",
+      "source": "newkrok/three-particles examples-data.js"
+    },
+    {
+      "id": "nk-sparkler",
+      "engine": "nk",
+      "name": "Fading sparkler",
+      "group": "Bursts",
+      "kind": "preset",
+      "file": "/fx/nk/effects/fading-sparkler.json",
+      "source": "newkrok/three-particles examples-data.js"
+    },
+    {
+      "id": "nk-magnetic",
+      "engine": "nk",
+      "name": "Magnetic field",
+      "group": "Electric",
+      "kind": "preset",
+      "file": "/fx/nk/effects/magnetic-field.json",
+      "source": "newkrok/three-particles examples-data.js"
+    },
+    {
+      "id": "nk-laser",
+      "engine": "nk",
+      "name": "Laser ribbon",
+      "group": "Electric",
+      "kind": "preset",
+      "file": "/fx/nk/effects/laser-ribbon.json",
+      "source": "newkrok/three-particles examples-data.js"
+    },
+    {
+      "id": "stk-thunder",
+      "engine": "strike",
+      "name": "Thunderstrike",
+      "group": "Lightning",
+      "kind": "thunder",
+      "source": "three.js r152 examples/jsm/geometries/LightningStrike.js"
+    },
+    {
+      "id": "stk-chain",
+      "engine": "strike",
+      "name": "Chain arc",
+      "group": "Lightning",
+      "kind": "chain",
+      "source": "three.js r152 LightningStrike.js"
+    },
+    {
+      "id": "stk-storm",
+      "engine": "strike",
+      "name": "Storm",
+      "group": "Lightning",
+      "kind": "storm",
+      "source": "three.js r152 LightningStrike.js"
+    },
+    {
+      "id": "qk-water",
+      "engine": "quarks",
+      "name": "Water blast",
+      "group": "Water",
+      "kind": "water",
+      "source": "three.quarks cone + bubble texture"
+    },
+    {
+      "id": "qk-sand",
+      "engine": "quarks",
+      "name": "Sand storm",
+      "group": "Sand",
+      "kind": "sand",
+      "source": "three.quarks turbulence + smoke texture"
+    },
+    {
+      "id": "nk-tornado",
+      "engine": "nk",
+      "name": "Tornado",
+      "group": "Twister",
+      "kind": "preset",
+      "file": "/fx/nk/effects/tornado.json",
+      "source": "newkrok/three-particles examples"
+    },
+    {
+      "id": "nk-leaves",
+      "engine": "nk",
+      "name": "Flying leaves",
+      "group": "Wind",
+      "kind": "preset",
+      "file": "/fx/nk/effects/flying-leaves.json",
+      "source": "newkrok/three-particles examples"
+    },
+    {
+      "id": "nk-feathers",
+      "engine": "nk",
+      "name": "Feathers",
+      "group": "Wind",
+      "kind": "preset",
+      "file": "/fx/nk/effects/feathers.json",
+      "source": "newkrok/three-particles examples"
+    },
+    {
+      "id": "nk-fall-leaves",
+      "engine": "nk",
+      "name": "Falling leaves",
+      "group": "Wind",
+      "kind": "preset",
+      "file": "/fx/nk/effects/falling-leaves.json",
+      "source": "newkrok/three-particles examples"
+    },
+    {
+      "id": "nk-fog",
+      "engine": "nk",
+      "name": "Ground fog",
+      "group": "Wind",
+      "kind": "preset",
+      "file": "/fx/nk/effects/soft-ground-fog.json",
+      "source": "newkrok/three-particles examples"
+    },
+    {
+      "id": "nk-bubbles",
+      "engine": "nk",
+      "name": "Rising bubbles",
+      "group": "Water",
+      "kind": "preset",
+      "file": "/fx/nk/effects/rising-bubbles.json",
+      "source": "newkrok/three-particles examples"
+    },
+    {
+      "id": "nk-underwater",
+      "engine": "nk",
+      "name": "Underwater bubbles",
+      "group": "Water",
+      "kind": "preset",
+      "file": "/fx/nk/effects/underwater-bubbles.json",
+      "source": "newkrok/three-particles examples"
+    },
+    {
+      "id": "nk-bubble-pop",
+      "engine": "nk",
+      "name": "Bubble burst",
+      "group": "Water",
+      "kind": "preset",
+      "file": "/fx/nk/effects/bubble-surface-pop.json",
+      "source": "newkrok/three-particles examples"
+    },
+    {
+      "id": "nk-rocks",
+      "engine": "nk",
+      "name": "Rock explosion",
+      "group": "Earth",
+      "kind": "preset",
+      "file": "/fx/nk/effects/rock-explosion.json",
+      "source": "newkrok/three-particles examples"
+    },
+    {
+      "id": "nk-debris",
+      "engine": "nk",
+      "name": "Rock debris",
+      "group": "Earth",
+      "kind": "preset",
+      "file": "/fx/nk/effects/rock-debris-explosion.json",
+      "source": "newkrok/three-particles examples"
+    },
+    {
+      "id": "nk-sand",
+      "engine": "nk",
+      "name": "Dust storm",
+      "group": "Sand",
+      "kind": "preset",
+      "file": "/fx/nk/effects/sand-storm.json",
+      "source": "newkrok smoke preset, sand colored"
+    },
+    {
+      "id": "stk-fissure",
+      "engine": "strike",
+      "name": "Ground fissure",
+      "group": "Earth",
+      "kind": "fissure",
+      "source": "three.js LightningStrike laid on the deck"
+    },
+    {
+      "id": "nv-embers",
+      "engine": "nv",
+      "name": "Ember swarm",
+      "group": "Fire",
+      "kind": "embers",
+      "source": "NVIDIA GameWorks Graphics Samples — Compute Particles"
+    },
+    {
+      "id": "nv-fire",
+      "engine": "nv",
+      "name": "GPU fire",
+      "group": "Fire",
+      "kind": "fire",
+      "source": "NVIDIA GameWorks Graphics Samples — Compute Particles"
+    },
+    {
+      "id": "nv-smoke",
+      "engine": "nv",
+      "name": "GPU smoke",
+      "group": "Smoke",
+      "kind": "smoke",
+      "source": "NVIDIA GameWorks Graphics Samples — Compute Particles"
+    },
+    {
+      "id": "nv-water",
+      "engine": "nv",
+      "name": "Water surface",
+      "group": "Water",
+      "kind": "water",
+      "source": "NVIDIA GameWorks Graphics Samples — Compute Water Simulation"
+    }
+  ]
+}

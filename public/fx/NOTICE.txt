@@ -1,0 +1,74 @@
+VFX Rack vendors these particle projects. Do not strip these notices.
+
+1. Effekseer + EffekseerForWebGL 1.70e
+   https://github.com/effekseer/Effekseer
+   https://github.com/effekseer/EffekseerForWebGL
+   https://github.com/effekseer/ResourceData
+   Runtime: public/fx/effekseer/effekseer.js + effekseer.wasm (v1.70e)
+   Effects: public/fx/effekseer/runtime/Resources/*.efk
+            public/fx/effekseer/samples/**/*.efkefc
+   License: MIT
+
+2. three-nebula 13.3.0 (Helix)
+   https://github.com/creativelifeform/three-nebula
+   Textures and glTF: public/fx/nebula/assets (sandbox/assets)
+   Behaviours ported from sandbox/examples (same initializers, zones, and rates)
+   JSON: public/fx/nebula/lifecycle.json, emitter-behaviors.json
+   License: MIT (LICENSE.md)
+
+3. tsParticles presets
+   https://github.com/tsparticles/tsparticles
+   Packages: @tsparticles/preset-fireworks, fire, confetti, snow, fountain,
+   links, stars, hyperspace, bubbles, big-circles, triangles, firefly, sea-anemone
+   License: MIT
+
+4. three.quarks 0.18.0 (Alchemist0823)
+   https://github.com/Alchemist0823/three.quarks
+   JSON: public/fx/quarks/ps.json, AcidBoiling.json, subEmitter2.json
+   Textures: public/fx/quarks/textures (quarks.examples/public/textures)
+   Muzzle flash follows packages/quarks.examples/muzzleFlashDemo.js
+   License: MIT
+
+5. @newkrok/three-particles 3.0.0
+   https://github.com/NewKrok/three-particles
+   Presets: public/fx/nk/effects (examples/examples-data.js)
+   Textures: public/fx/nk/textures
+   License: MIT
+
+6. LightningStrike from three.js r152 examples
+   https://github.com/mrdoob/three.js/blob/r152/examples/jsm/geometries/LightningStrike.js
+   Vendored at src/fx/vendor/LightningStrike.js (unchanged algorithm)
+   License: MIT
+
+7. NVIDIA GameWorks Graphics Samples
+   Compute Particles and Compute Water Simulation (es3aep-kepler)
+   https://github.com/hghdev/NVIDIAGameWorks-GraphicsSamples
+   Ported in src/fx/nv-bank.ts. The particle update is the sample integrator
+   (fBm noise + softened attractor). Fire and smoke are that integrator with
+   different lift, respawn, color, and blend. Water is the sample heightfield
+   step. Browsers cannot run the original compute shaders; the algorithms are
+   unchanged.
+   Copyright (c) 2014-2015, NVIDIA CORPORATION. All rights reserved.
+   Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions are met:
+     * Redistributions of source code must retain the copyright notice, this
+       list of conditions and the following disclaimer.
+     * Redistributions in binary form must reproduce the copyright notice,
+       this list of conditions and the following disclaimer in the
+       documentation and/or other materials provided with the distribution.
+     * Neither the name of NVIDIA CORPORATION nor the names of its
+       contributors may be used to endorse or promote products derived from
+       this software without specific prior written permission.
+   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS "AS IS" AND ANY EXPRESS
+   OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+   WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+   DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE
+   LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+   CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+   SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+   INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+   CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+   ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+   POSSIBILITY OF SUCH DAMAGE.
+   This software contains source code provided by NVIDIA Corporation.
+
